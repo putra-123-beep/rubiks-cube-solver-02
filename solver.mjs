@@ -21,7 +21,7 @@
 // variant) to 19.0. Shorter solutions score much higher against par
 // (14-16 moves), so the extra search is where the points are.
 
-import { BASIC, Cube } from '../repo/cube.mjs';
+import { BASIC, Cube } from './cube.mjs';
 
 // ---------------------------------------------------------------- combinatorics
 
